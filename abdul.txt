@@ -1,0 +1,21 @@
+# Nmap 7.99 scan initiated Mon Jun 29 12:07:47 2026 as: /usr/lib/nmap/nmap --privileged -sS -oN abdul.txt 192.168.226.129/24
+Nmap scan report for 192.168.226.1
+Host is up (0.00026s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+7070/tcp open  realserver
+MAC Address: 00:50:56:C0:00:08 (VMware)
+
+Nmap scan report for 192.168.226.2
+Host is up (0.00020s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: 00:50:56:E9:46:A4 (VMware)
+
+Nmap scan report for 192.168.226.254
+Host is up (0.00021s latency).
+All 1000 scanned ports on 192.168.226.254 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 00:50:56:F6:73:EE (VMware)
+
